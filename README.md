@@ -1,6 +1,6 @@
 # Projetos-VSCode
 
-![alt text](image.png)  
+<img src="image.png" alt="Print do projeto" width="400" />   
 
 # Função
 
