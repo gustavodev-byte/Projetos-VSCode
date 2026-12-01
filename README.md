@@ -1,5 +1,7 @@
 # Projetos-VSCode
 
+![Texto Alternativo](https://visualstudio.microsoft.com/pt-br/downloads/)   
+
 # Função
 
 Neste repositório estou guardando meus primeiros projetos 
