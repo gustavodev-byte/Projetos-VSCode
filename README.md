@@ -4,6 +4,10 @@
 
 Neste repositório estou guardando meus primeiros projetos 
 
-# O que contem? 
+# Como é Divido? 
+
+Ele é divido por MÓDULOS e MUNDOS, cada um divido por níveis com exercícios aumentando a dificuldade de forma gradual
+
+# O que contem no Módulo 1 ? 
 
 Funções bases, como contas simples, conceitos aritméticos, Tratando Dados e Fanzendo Contas.
