@@ -12,3 +12,4 @@ lista = [al4,al2,al3,al1]
 sorteio = random.choice(lista)
 
 print("O aluno(a) sorteado foi o(a) {}" .format(sorteio))
+

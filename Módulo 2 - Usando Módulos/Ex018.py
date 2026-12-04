@@ -10,3 +10,4 @@ hip = math.hypot(cat1,cat2)
 print("Cateto Oposto: {}" .format(cat1))
 print("Cateto Adjacente: {}" .format(cat2))
 print("A hipotenusa com base nessas medidas é {:.2f}" .format(hip))
+
