@@ -13,6 +13,7 @@ s = math.sin(angulo_radiano)
 c = math.cos(angulo_radiano)
 t = math.tan(angulo_radiano)
 
+
 print("ÂNGULO TOTAL: {:.2f}" .format(angulo))
 print("SENO: {:.2f}" .format(s))
 print("COSSENO: {:.2f}" .format(c))
