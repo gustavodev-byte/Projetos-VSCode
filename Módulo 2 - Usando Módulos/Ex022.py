@@ -3,6 +3,6 @@
 import pygame
 pygame.init()
 
-pygame.mixer.music.load('ex0022.mp3')
+pygame.mixer.music.load("Caminho do arquivo")
 pygame.mixer.music.play()
 pygame.event.wait()
